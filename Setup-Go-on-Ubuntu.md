@@ -45,3 +45,13 @@ The command above will build an executable named hello in the directory alongsid
 $ ./hello
 hello, world
 ```
+## Install [LiteIDE](http://liteide.org/en/doc/install/)
+Download the [archive](http://liteide.org/en/download/) and extract it into `/usr/local` or `$HOME`. (The setup is performed in Ubuntu 18.04.1 LTS)
+```
+ sudo tar -C /usr/local/ -xzf liteidex36.linux64-qt5.5.1.tar.gz
+```
+and run it:
+```
+$ cd /usr/local/liteide/bin
+$ ./liteide&
+```
