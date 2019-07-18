@@ -20,6 +20,10 @@ Edit `~/.bash_profile` to add the following line:
 ```
 export GOPATH=$HOME/project
 ```
+For convenience, add the workspace's bin subdirectory to your PATH:
+```
+export PATH=$PATH:$GOPATH/bin
+```
 Save and exit your editor. Then, source your `~/.bash_profile`.
 ```
 source ~/.bash_profile
