@@ -59,3 +59,20 @@ and run it:
 $ cd /usr/local/liteide/bin
 $ ./liteide&
 ```
+## Trouble shooting
+For some release version it got an error when you run test command `go test`
+> runtime/cgo  
+> exec: "gcc": executable file not found in $PATH  
+It's caused by the CGO_ENABLED is turn on as default. You can check by run  
+```
+$ go env
+```
+> CGO_ENABLED="1"
+need to turn off by add following command to ~/.profile
+```
+export CGO_ENABLED=0
+```
+then run
+```
+$ source ~/.profile
+```
