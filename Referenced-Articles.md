@@ -5,4 +5,5 @@
 [How to Use Docker Compose to Run Multiple Instances of a Service in Development](https://pspdfkit.com/blog/2018/how-to-use-docker-compose-to-run-multiple-instances-of-a-service-in-development/)
 
 ## Kubernetes  
-[Kubernetes Services: Exposed!](https://medium.com/@pczarkowski/kubernetes-services-exposed-86d45c994521)
+[Kubernetes Services: Exposed!](https://medium.com/@pczarkowski/kubernetes-services-exposed-86d45c994521)  
+[Example Kubernetes yaml to pull a private DockerHub image](https://gist.github.com/rkuzsma/b9a0e342c56479f5e58d654b1341f01e)
