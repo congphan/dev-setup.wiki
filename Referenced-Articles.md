@@ -12,5 +12,8 @@
 [Kubernetes NodePort Custom Port](https://stackoverflow.com/questions/43935502/kubernetes-nodeport-custom-port)  
 [Building and Launching a Simple Application on Minikube](https://tomasalabes.me/blog/partnership/2019/01/20/Building-and-Launching-a-Simple-Application-on-Minikube.html)
 
+## Go  
+[Go module](https://github.com/golang/go/wiki/Modules#when-should-i-use-the-replace-directive)  
+[Migrating to Go Modules](https://blog.golang.org/migrating-to-go-modules)  
 ## Database Migration  
 [golang-migrate](https://github.com/golang-migrate/migrate)
