@@ -15,5 +15,7 @@
 ## Go  
 [Go module](https://github.com/golang/go/wiki/Modules#when-should-i-use-the-replace-directive)  
 [Migrating to Go Modules](https://blog.golang.org/migrating-to-go-modules)  
+[Structuring Applications in Go](https://medium.com/@benbjohnson/structuring-applications-in-go-3b04be4ff091)  
+[Go Project Layout](https://medium.com/golang-learn/go-project-layout-e5213cdcfaa2)
 ## Database Migration  
 [golang-migrate](https://github.com/golang-migrate/migrate)
