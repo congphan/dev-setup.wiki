@@ -4,7 +4,10 @@
 [So you want to Dockerize your React app?](https://medium.com/greedygame-engineering/so-you-want-to-dockerize-your-react-app-64fbbb74c217)  
 
 ## Docker
-[How to Use Docker Compose to Run Multiple Instances of a Service in Development](https://pspdfkit.com/blog/2018/how-to-use-docker-compose-to-run-multiple-instances-of-a-service-in-development/)
+[How to Use Docker Compose to Run Multiple Instances of a Service in Development](https://pspdfkit.com/blog/2018/how-to-use-docker-compose-to-run-multiple-instances-of-a-service-in-development/)  
+[Access Private Repositories from Your Dockerfile Without Leaving Behind Your SSH Keys](https://vsupalov.com/build-docker-image-clone-private-repo-ssh-key/)  
+[Installing Packages from a Private Repo into your Docker Container](https://medium.com/@erika_dike/installing-package-from-a-private-repo-in-your-docker-container-f45b1a4954a2)  
+[Docker build](https://docs.docker.com/engine/reference/commandline/build/)
 
 ## Kubernetes  
 [Kubernetes Services: Exposed!](https://medium.com/@pczarkowski/kubernetes-services-exposed-86d45c994521)  
