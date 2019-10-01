@@ -21,4 +21,7 @@
 [Structuring Applications in Go](https://medium.com/@benbjohnson/structuring-applications-in-go-3b04be4ff091)  
 [Go Project Layout](https://medium.com/golang-learn/go-project-layout-e5213cdcfaa2)
 ## Database Migration  
-[golang-migrate](https://github.com/golang-migrate/migrate)
+[golang-migrate](https://github.com/golang-migrate/migrate)  
+## Authentication  
+[Simple JWT Authentication for Golang](https://medium.com/@stle/simple-jwt-authentication-for-golang-part-1-6f314b456aa)  
+[Authentication in Golang](https://blog.usejournal.com/authentication-in-golang-c0677bcce1a8)
