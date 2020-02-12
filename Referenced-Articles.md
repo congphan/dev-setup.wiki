@@ -2,6 +2,7 @@
 [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)  
 [Dockerizing a React App](https://mherman.org/blog/dockerizing-a-react-app/#project-setup)  
 [So you want to Dockerize your React app?](https://medium.com/greedygame-engineering/so-you-want-to-dockerize-your-react-app-64fbbb74c217)  
+[Promise-basics](https://javascript.info/promise-basics)
 
 ## Docker
 [How to Use Docker Compose to Run Multiple Instances of a Service in Development](https://pspdfkit.com/blog/2018/how-to-use-docker-compose-to-run-multiple-instances-of-a-service-in-development/)  
